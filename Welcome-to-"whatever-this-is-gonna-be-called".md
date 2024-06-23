@@ -1,4 +1,8 @@
-# Documentation
+# Welcome to "whatever this is gonna be called"
+
+Follow the following documentation to get your app's services set up in no time!
+
+### Documentation
 
 0. [Getting started](getting-started)
 1. [Setting up Firebase](Setting-up-Firebase)
