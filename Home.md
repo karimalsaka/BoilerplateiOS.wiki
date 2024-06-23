@@ -1,4 +1,4 @@
-# Welcome to whatever his is called
+# Welcome to whatever this will be called
 
 Follow the following tutorial to get your app set up in no time!
 
