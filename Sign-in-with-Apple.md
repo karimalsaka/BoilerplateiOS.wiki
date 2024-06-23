@@ -8,3 +8,6 @@ In Xcode, select your project target file, go to the `Signing and Capabilities` 
 
 
 Sign in with apple should now be working in your app!
+
+---
+[Previous: Setting up Email and Password Authentication](Setting-up-Email-and-Password-Authentication) | [Next: Firebase Firestore](Firebase-Firestore)
