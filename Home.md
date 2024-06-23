@@ -11,4 +11,4 @@ Follow the following tutorial to get your app set up in no time!
 4. [Firebase Firestore](Firebase-Firestore)
 5. [Apple Tracking Transparency](Apple-Tracking-Transparency)
 6. [Connecting RevenueCat to your App](Connecting-RevenueCat-to-your-App)
-7. [Understanding the coordinator](Understanding-the-coordinator)
+7. [Understanding the coordinator](Understanding-the-coordinator-pattern-for-navigation)
