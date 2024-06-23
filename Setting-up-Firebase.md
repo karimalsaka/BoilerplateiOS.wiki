@@ -14,6 +14,8 @@ Input your app's `Bundle Identifier` in the first field and your chosen app name
 
 Download the GoogleService-Info.plist file and add it to the app folder, then click `Next`.
 
+[Previous: Getting started](Getting-started) | [Next: Setting up Email and Password Authentication](Setting-up-Email-and-Password-Authentication)
+
 ![Image (2)](https://github.com/karimalsaka/MyAppTemplate/assets/25093211/6a98fca3-3f09-43d0-ab51-636bce1dc8e5)
 
 ![Image (3)](https://github.com/karimalsaka/MyAppTemplate/assets/25093211/c9ab13b2-ec42-483f-9c29-4a58fb463efc)
