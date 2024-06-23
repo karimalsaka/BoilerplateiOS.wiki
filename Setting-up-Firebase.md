@@ -31,5 +31,3 @@ The initalisation code is already in the app, so just click `Next`.
 You're all done - click `Continue to the console`
 
 ![Image (6)](https://github.com/karimalsaka/MyAppTemplate/assets/25093211/0532521d-e873-448b-88e2-06b4cc20f27a)
-
-
