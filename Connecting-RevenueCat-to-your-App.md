@@ -6,3 +6,5 @@ Below is RevenueCat's guide to connecting your App Store Connect to RevenueCat's
 
 Once that's complete, create a Paywall on the RevenueCat website (By going to `Paywalls` under `Monetization Tools` in the side menu). Now run your app and your log in, you're paywall will appear the first time you land on the home screen!
 
+---
+[Previous: Apple Tracking Transparency](Apple-Tracking-Transparency) | [Next: Understanding the coordinator](Understanding-the-coordinator)
