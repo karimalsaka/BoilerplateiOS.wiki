@@ -1,6 +1,6 @@
 # Documentation
 
-0. [Getting started](Getting-started)
+0. [0. Getting started](Getting-started)
 1. [Setting up Firebase](Setting-up-Firebase)
 2. [Setting up Email and Password Authentication](Setting-up-Email-and-Password-Authentication)
 3. [Sign in with Apple](Sign-in-with-Apple)
