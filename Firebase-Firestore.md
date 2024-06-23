@@ -13,3 +13,5 @@ Database access rules can be changed by going to the `Rules` tab after creating 
 
 \
 Currently when a user signs up, there is logic in the app that creates a new user in `Cloud Firestore`, and some basic properties such as email, user id and creation date (See `func createNewUser` in `UserManager.swift`.
+
+[Previous: Sign in with Apple](Sign-in-with-Apple) | [Next: Apple Tracking Transparency](Apple-Tracking-Transparency)
