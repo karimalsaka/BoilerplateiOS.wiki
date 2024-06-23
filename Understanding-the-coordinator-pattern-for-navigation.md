@@ -111,3 +111,6 @@ case .dashboard:
 ```
 
 Now run the app and Voila! you should see you tab in the tabbar!
+
+---
+[Previous: Connecting RevenueCat to your App](Connecting-RevenueCat-to-your-App)
