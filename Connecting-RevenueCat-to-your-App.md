@@ -1,6 +1,6 @@
 After adding your iOS app to your RevenueCat project, go to `MyApp.swift`. Uncomment line 9 and plug in your API Key into the `Purchases.configure(withAPIKey:)` call.
 
-Next, go to `PurchasesManager`. You'll notice some lines have been commented out, this is to allow the project to build without crashing due to an invalid API key in `MyApp.swift`. Delete everything in the file and replace it with the following code:
+Next, go to `PurchasesManager`. You'll notice some lines have been commented out, this is to allow the project to build without crashing due to not passing a valid RevenueCat API key in the step above. Delete everything in the file and replace it with the following code:
 
 ```
 import Foundation
