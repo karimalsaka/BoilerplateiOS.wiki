@@ -1,4 +1,4 @@
-To get started simply clone this repo and run the `.xcodeproj` file.
+To get started simply clone this repo and open the `.xcodeproj` file.
 
 Now you're ready to start by connecting your app to Firebase!
 
